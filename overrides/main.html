@@ -5,6 +5,11 @@
 <script data-goatcounter="{{ config.extra.goatcounter }}" async src="https://gc.zgo.at/count.js"></script>
 {% endblock %}
 
+{# In the head, so the logo is chosen before it is drawn. Credits: images/logos/CREDITS.txt #}
+{% block extrahead %}
+<script src="{{ 'javascripts/logo.js' | url }}"></script>
+{% endblock %}
+
 {# Shown on every page whose .md file starts with "missing_images: true". #}
 {% block content %}
 {% if page.meta and page.meta.missing_images %}

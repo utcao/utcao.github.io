@@ -47,6 +47,7 @@ site_name: "Yu-tao Cao"
 theme:
   name: material
   custom_dir: overrides
+  favicon: images/logos/dna.svg  # browser tab; the logo in the header is random, see javascripts/logo.js
   font: false  # Roboto comes from stylesheets/fonts.css, not from Google
   features:
     - navigation.tabs
