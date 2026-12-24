@@ -10,6 +10,9 @@
 .missing-images p { margin: 0.4rem 0; }
 .missing-images .missing-images__title { font-size: 1.15rem; font-weight: 700; }
 
+/* White glow, so the darker logos stand out on the blue header */
+.md-logo img:is([src$="dna.svg"], [src$="fly.svg"], [src$="muscle.svg"], [src$="microscope.svg"]) { filter: drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff); }
+
 /* Picture below an entry in the list of publications */
 .md-typeset .publication-figure { display: block; margin: 0.6rem 0 0.2rem; }
 
