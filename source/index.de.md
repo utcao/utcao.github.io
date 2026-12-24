@@ -7,15 +7,15 @@ hide:
 
 [:material-email: cao.yt@outlook.com](mailto:cao.yt@outlook.com) | [:fontawesome-brands-linkedin: LinkedIn](https://www.linkedin.com/in/caoyt) | [:fontawesome-brands-github: GitHub](https://github.com/utcao) | [:fontawesome-brands-orcid: ORCID](https://orcid.org/0000-0002-9136-6678)
 
-Ich promoviere am Friedrich-Miescher-Laboratorium an der Schnittstelle von Evolutionsgenetik, Statistik und maschinellem Lernen. In meiner Forschung untersuche ich, wie Rauschen in der Genexpression die Anpassung an die Umwelt beeinflusst. Den Begriff „Rauschen“ verwende ich hier im weiten Sinne: als Variabilität der Expression zwischen Individuen einer Auszuchtpopulation in einer gemeinsamen Umwelt.
+Ich promoviere am Friedrich-Miescher-Laboratorium an der Schnittstelle von **Evolutionsgenetik**, **Statistik** und **maschinellem Lernen**. In meiner Forschung untersuche ich, wie **Rauschen in der Genexpression** die **Anpassung an die Umwelt** beeinflusst. Den Begriff „Rauschen“ verwende ich hier im weiten Sinne: als Variabilität der Expression zwischen Individuen einer Auszuchtpopulation in einer gemeinsamen Umwelt.
 
 ## Forschung
 
 Phänotypisches Rauschen, einschließlich des Rauschens in der Genexpression, geht häufig mit nachteiligen Auswirkungen auf die Fitness einher. Zahlreiche Studien haben daher die Mechanismen untersucht, die es verringern. Rauschen ist jedoch nicht immer von Nachteil: Es trägt nachweislich zur Zelldifferenzierung bei, und theoretische Modelle sagen voraus, dass es die Anpassung erleichtert. Wie Rauschen zur Anpassung beiträgt, ist dennoch kaum verstanden. Abgesehen von Hsp90, einem bekannten Puffer phänotypischer Variation, wurden bisher nur wenige Gene damit in Verbindung gebracht. Auch die Wege, auf denen sich Rauschen ausbreitet und die Fitness beeinflusst, sind noch weitgehend unklar.
 
-Mein Promotionsprojekt befasst sich mit zwei Aspekten dieser Frage: wie Expressionsrauschen Koexpressionsnetzwerke von Genen beeinflusst und was globale Veränderungen des Rauschens über viele Gene hinweg antreibt. Zusammen sollen diese Ziele dazu beitragen zu erklären, wie sich das Rauschen einzelner Gene auf ganze Netzwerke und letztlich auf die Fitness auswirken kann.
+Mein Promotionsprojekt befasst sich mit zwei Aspekten dieser Frage: wie Expressionsrauschen **Koexpressionsnetzwerke von Genen** beeinflusst und was **globale Veränderungen des Rauschens** über viele Gene hinweg antreibt. Zusammen sollen diese Ziele dazu beitragen zu erklären, wie sich das Rauschen einzelner Gene auf ganze Netzwerke und letztlich auf die Fitness auswirken kann.
 
-Ich verfüge über sieben Jahre Ausbildung in Genetik und Bioinformatik. Neben der Evolutionsgenetik habe ich an Projekten in der funktionellen Genomik (Chromosomenorganisation) und im Hochdurchsatz-Screening (Massively Parallel Reporter Assays, MPRA) mitgewirkt. Angeregt durch diese Erfahrungen möchte ich Hochdurchsatzexperimente mit Sequenziertechnologien verbinden, um grundlegende Fragen der Evolution und der Krankheitsentstehung zu untersuchen.
+Ich verfüge über sieben Jahre Ausbildung in Genetik und Bioinformatik. Neben der Evolutionsgenetik habe ich an Projekten in der **funktionellen Genomik** (Chromosomenorganisation) und im **Hochdurchsatz-Screening** (Massively Parallel Reporter Assays, MPRA) mitgewirkt. Angeregt durch diese Erfahrungen möchte ich Hochdurchsatzexperimente mit Sequenziertechnologien verbinden, um grundlegende Fragen der Evolution und der Krankheitsentstehung zu untersuchen.
 
 ## Kenntnisse
 

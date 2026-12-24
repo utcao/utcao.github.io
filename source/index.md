@@ -7,15 +7,15 @@ hide:
 
 [:material-email: cao.yt@outlook.com](mailto:cao.yt@outlook.com) | [:fontawesome-brands-linkedin: LinkedIn](https://www.linkedin.com/in/caoyt) | [:fontawesome-brands-github: GitHub](https://github.com/utcao) | [:fontawesome-brands-orcid: ORCID](https://orcid.org/0000-0002-9136-6678)
 
-I am a PhD student at the Friedrich Miescher Laboratory, working at the intersection of evolutionary genetics, statistics and machine learning. My research examines how gene expression noise influences environmental adaptation. Here I use "noise" in a broad sense: variability in expression among individuals of an outbred population in a shared environment.
+I am a PhD student at the Friedrich Miescher Laboratory, working at the intersection of **evolutionary genetics**, **statistics** and **machine learning**. My research examines how **gene expression noise** influences **environmental adaptation**. Here I use "noise" in a broad sense: variability in expression among individuals of an outbred population in a shared environment.
 
 ## Research
  
 Phenotypic noise, including gene expression noise, is often associated with detrimental effects on fitness, and numerous studies have therefore investigated the mechanisms that reduce it. Yet noise is not always a cost: gene expression noise has been shown to contribute to cell differentiation, and theoretical models predict that it facilitates adaptation. Still, how noise contributes to adaptation remains poorly understood. Apart from Hsp90, a well-known buffer of phenotypic variation, few specific genes have been implicated, and the routes by which noise propagates to affect fitness remain largely unclear.
 
-My doctoral project addresses two aspects of this question: how expression noise affects gene co-expression networks, and what drives global shifts in noise across many genes. Together, these aims will help explain how noise in individual genes can scale up to affect whole networks and, ultimately, fitness.
+My doctoral project addresses two aspects of this question: how expression noise affects **gene co-expression networks**, and what drives **global shifts in noise** across many genes. Together, these aims will help explain how noise in individual genes can scale up to affect whole networks and, ultimately, fitness.
 
-I have seven years of training in genetics and bioinformatics. In addition to evolutionary genetics, I have contributed to projects in functional genomics (chromosome organization) and high-throughput screening (massively parallel reporter assays, MPRA). Inspired by these experiences, I aim to integrate high-throughput experiments with sequencing technologies to address fundamental questions in both evolution and disease development.
+I have seven years of training in genetics and bioinformatics. In addition to evolutionary genetics, I have contributed to projects in **functional genomics** (chromosome organization) and **high-throughput screening** (massively parallel reporter assays, MPRA). Inspired by these experiences, I aim to integrate high-throughput experiments with sequencing technologies to address fundamental questions in both evolution and disease development.
 
 ## Skills
 
