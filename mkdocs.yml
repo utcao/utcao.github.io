@@ -94,12 +94,12 @@ plugins:
     languages:
     - locale: en
       name: English
-      copyright: '<a href="/privacy/">Privacy</a>'
+      copyright: '<a href="/privacy/">Privacy</a> · Unless stated otherwise, text and data mining and AI training are not permitted.'
       default: true
       build: true
     - locale: zh
       name: 中文
-      copyright: '<a href="/zh/privacy/">隐私说明</a>'
+      copyright: '<a href="/zh/privacy/">隐私说明</a> · 除另有说明外，禁止对本站内容进行文本与数据挖掘或用于训练人工智能。'
       build: true
       nav_translations:
         Home: 首页
@@ -111,7 +111,7 @@ plugins:
         Tools: 工具
     - locale: de
       name: Deutsch
-      copyright: '<a href="/de/privacy/">Datenschutz</a>'
+      copyright: '<a href="/de/privacy/">Datenschutz</a> · Sofern nicht anders angegeben, sind Text und Data Mining sowie KI-Training nicht gestattet.'
       build: true
       nav_translations:
         Home: Startseite
