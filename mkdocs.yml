@@ -28,6 +28,9 @@ extra:
     - icon: fontawesome/brands/bluesky
       link: https://bsky.app/profile/yu-tao.bsky.social
       name: Yu-tao Cao on Bluesky
+    - icon: fontawesome/brands/orcid
+      link: https://orcid.org/0000-0002-9136-6678
+      name: Yu-tao Cao on ORCID
 # - Notebooks:
 #   - PythonExercises:
 #     - DailyOperations: notebooks/inCommonUse.md
