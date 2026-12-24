@@ -27,6 +27,9 @@ extra:
     - icon: fontawesome/brands/linkedin
       link: https://www.linkedin.com/in/caoyt
       name: Yutao Cao on LinkedIn
+    - icon: fontawesome/brands/bluesky
+      link: https://bsky.app/profile/yu-tao.bsky.social
+      name: Yutao Cao on Bluesky
 # - Notebooks:
 #   - PythonExercises:
 #     - DailyOperations: notebooks/inCommonUse.md
