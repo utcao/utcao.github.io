@@ -28,6 +28,8 @@ hide:
 
 - **Cao Y**#, Ai Y #, Zhang X, Zhang J, Long X, Zhu Y, Wang L, Gu Q, Han H. Genome-wide
 epigenetic dynamics during postnatal skeletal muscle growth in Hu sheep. *Commun Biol.* 2023
+  ![示意图：湖羊肌肉生长过程中 DNA 甲基化与染色质可及性如何调控基因表达](images/publications/hu-sheep-muscle-epigenetics.jpg){ .publication-figure }
+  <small>DNA 甲基化与染色质可及性对肌肉生长相关基因的可能调控方式。 图 10，来源： [Cao et al. 2023](https://doi.org/10.1038/s42003-023-05439-0), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)</small>
 - Liu Z#, **Cao Y**#, Ai Y #, Lin G, Yin X, Wang L, Wang M, Zhang B, Wu K, Guo Y, Han H. Effects of
 Selenium Yeast on Egg Quality, Plasma Antioxidants, Selenium Deposition and Eggshell Formation in Aged Laying Hens. *Animals (Basel).* 2023
 - Wang M, Qi Y, **Cao Y**, Zhang X, Wang Y, Liu Q, Zhang J, Zhou G, Ai Y, Wei S, Wang L, Liu G, Lian Z, Han H. Domain fusion TLR2-4 enhances the autophagy-dependent clearance of Staphylococcus aureus in the genetic engineering goat. *Elife*. 2022

@@ -10,6 +10,9 @@
 .missing-images p { margin: 0.4rem 0; }
 .missing-images .missing-images__title { font-size: 1.15rem; font-weight: 700; }
 
+/* Picture below an entry in the list of publications */
+.md-typeset .publication-figure { display: block; margin: 0.6rem 0 0.2rem; }
+
 /* Cards on the Tools page */
 .tool-grid {
   display: grid;
