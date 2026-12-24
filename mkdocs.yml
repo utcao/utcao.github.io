@@ -46,6 +46,7 @@ site_name: "Yu-tao Cao"
 theme:
   name: material
   custom_dir: overrides
+  font: false  # Roboto comes from stylesheets/fonts.css, not from Google
   features:
     - navigation.tabs
     - navigation.sections
@@ -75,6 +76,7 @@ extra_javascript:
   - javascripts/tools/menu-button.js  # shows the left panel on the Tools page
   - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
 extra_css:
+  - stylesheets/fonts.css
   - stylesheets/extra.css
 # Languages: page.md = English, page.zh.md = Chinese, page.de.md = German.
 # A page without a translation shows page.md in every language.
