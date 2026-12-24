@@ -9,3 +9,34 @@
 }
 .missing-images p { margin: 0.4rem 0; }
 .missing-images .missing-images__title { font-size: 1.15rem; font-weight: 700; }
+
+/* Cards on the Tools page */
+.tool-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+  gap: 1rem;
+  align-items: start;
+}
+.tool-card {
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 8px;
+}
+.md-typeset .tool-card h2 { margin: 0 0 0.8rem; font-size: 1rem; font-weight: 700; }
+.tool-card label { display: block; margin-bottom: 0.6rem; font-size: 0.7rem; }
+.tool-card input,
+.tool-card select {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: 0.2rem;
+  padding: 0.4rem 0.5rem;
+  border: 1px solid var(--md-default-fg-color--light);
+  border-radius: 4px;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+  font: inherit;
+  font-size: 0.8rem;
+}
+.tool-result { min-height: 1.5em; font-weight: 700; }
+.md-typeset .tool-note { margin: 0; font-size: 0.65rem; color: var(--md-default-fg-color--light); }

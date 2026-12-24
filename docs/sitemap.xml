@@ -57,6 +57,14 @@
         <xhtml:link rel="alternate" hreflang="zh" href="Nonezh/statistics/freq/"/>
     </url>
     <url>
+        <loc>Nonetools/</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="Nonetools/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="Nonede/tools/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="Nonezh/tools/"/>
+    </url>
+    <url>
         <loc>Nonezh/</loc>
         <lastmod>2026-12-24</lastmod>
         <changefreq>daily</changefreq>
@@ -113,6 +121,14 @@
         <xhtml:link rel="alternate" hreflang="en" href="Nonestatistics/freq/"/>
     </url>
     <url>
+        <loc>Nonezh/tools/</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="Nonezh/tools/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="Nonede/tools/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Nonetools/"/>
+    </url>
+    <url>
         <loc>Nonede/</loc>
         <lastmod>2026-12-24</lastmod>
         <changefreq>daily</changefreq>
@@ -167,5 +183,13 @@
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/statistics/freq/"/>
         <xhtml:link rel="alternate" hreflang="en" href="Nonestatistics/freq/"/>
         <xhtml:link rel="alternate" hreflang="zh" href="Nonezh/statistics/freq/"/>
+    </url>
+    <url>
+        <loc>Nonede/tools/</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="de" href="Nonede/tools/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Nonetools/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="Nonezh/tools/"/>
     </url>
 </urlset>
