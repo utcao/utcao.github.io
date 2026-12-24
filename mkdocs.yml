@@ -86,10 +86,12 @@ plugins:
     languages:
     - locale: en
       name: English
+      copyright: '<a href="/privacy/">Privacy</a>'
       default: true
       build: true
     - locale: zh
       name: 中文
+      copyright: '<a href="/zh/privacy/">隐私说明</a>'
       build: true
       nav_translations:
         Home: 首页
@@ -101,6 +103,7 @@ plugins:
         Tools: 工具
     - locale: de
       name: Deutsch
+      copyright: '<a href="/de/privacy/">Datenschutz</a>'
       build: true
       nav_translations:
         Home: Startseite
