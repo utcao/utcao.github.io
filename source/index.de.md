@@ -5,7 +5,7 @@ hide:
 
 # Über mich
 
-cao.yt@outlook.com | [LinkedIn](https://www.linkedin.com/in/caoyt) | [GitHub](https://github.com/utcao) | [ORCID](https://orcid.org/0000-0002-9136-6678)
+[:material-email: cao.yt@outlook.com](mailto:cao.yt@outlook.com) | [:fontawesome-brands-linkedin: LinkedIn](https://www.linkedin.com/in/caoyt) | [:fontawesome-brands-github: GitHub](https://github.com/utcao) | [:fontawesome-brands-orcid: ORCID](https://orcid.org/0000-0002-9136-6678)
 
 Ich promoviere am Friedrich-Miescher-Laboratorium an der Schnittstelle von Evolutionsgenetik, Statistik und maschinellem Lernen. In meiner Forschung untersuche ich, wie Rauschen in der Genexpression die Anpassung an die Umwelt beeinflusst. Den Begriff „Rauschen“ verwende ich hier im weiten Sinne: als Variabilität der Expression zwischen Individuen einer Auszuchtpopulation in einer gemeinsamen Umwelt.
 

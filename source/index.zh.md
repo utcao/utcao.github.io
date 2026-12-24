@@ -5,7 +5,7 @@ hide:
 
 # 个人简介
 
-cao.yt@outlook.com | [LinkedIn](https://www.linkedin.com/in/caoyt) | [GitHub](https://github.com/utcao) | [ORCID](https://orcid.org/0000-0002-9136-6678)
+[:material-email: cao.yt@outlook.com](mailto:cao.yt@outlook.com) | [:fontawesome-brands-linkedin: LinkedIn](https://www.linkedin.com/in/caoyt) | [:fontawesome-brands-github: GitHub](https://github.com/utcao) | [:fontawesome-brands-orcid: ORCID](https://orcid.org/0000-0002-9136-6678)
 
 我是弗里德里希·米歇尔实验室（Friedrich Miescher Laboratory）的博士生，研究方向为进化遗传学、统计学与机器学习的交叉领域。我的研究探讨基因表达噪声如何影响环境适应。这里的“噪声”取其广义：处于相同环境中的远交群体，其个体之间在基因表达上的变异。
 

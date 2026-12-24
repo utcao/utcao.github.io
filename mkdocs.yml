@@ -63,6 +63,9 @@ markdown_extensions:
 - attr_list
 - footnotes
 - tables
+- pymdownx.emoji:  # icons such as :fontawesome-brands-github:
+    emoji_index: !!python/name:material.extensions.emoji.twemoji
+    emoji_generator: !!python/name:material.extensions.emoji.to_svg
 - pymdownx.arithmatex:
     generic: true
 - toc:
