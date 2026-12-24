@@ -24,8 +24,9 @@ extra:
     - icon: fontawesome/brands/github
       link: https://github.com/utcao
       name: utao on Github
-    # - icon: fontawesome/brands/linkedin
-    #   link: https://github.com/utcao
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/in/caoyt
+      name: Yutao Cao on LinkedIn
 # - Notebooks:
 #   - PythonExercises:
 #     - DailyOperations: notebooks/inCommonUse.md
