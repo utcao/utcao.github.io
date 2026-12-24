@@ -23,13 +23,13 @@ extra:
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/utcao
-      name: utao on Github
+      name: Yu-tao on Github
     - icon: fontawesome/brands/linkedin
       link: https://www.linkedin.com/in/caoyt
-      name: Yutao Cao on LinkedIn
+      name: Yu-tao Cao on LinkedIn
     - icon: fontawesome/brands/bluesky
       link: https://bsky.app/profile/yu-tao.bsky.social
-      name: Yutao Cao on Bluesky
+      name: Yu-tao Cao on Bluesky
 # - Notebooks:
 #   - PythonExercises:
 #     - DailyOperations: notebooks/inCommonUse.md
@@ -40,9 +40,9 @@ extra:
 
 #repo_url: https://github.com/utao-cao/wiki/
 site_author: caoyt
-site_description: "Personal homepage of Yutao Cao"
+site_description: "Personal homepage of Yu-tao Cao"
 site_dir: docs
-site_name: "Yutao Cao"
+site_name: "Yu-tao Cao"
 theme:
   name: material
   custom_dir: overrides
