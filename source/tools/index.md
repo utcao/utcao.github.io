@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # Tools
 
 Small tools that run in your browser. What you enter is not saved or sent anywhere.

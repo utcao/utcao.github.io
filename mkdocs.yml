@@ -72,6 +72,7 @@ extra_javascript:
   - javascripts/tools/fullscreen.js  # shared by clock and timer
   - javascripts/tools/clock.js
   - javascripts/tools/timer.js
+  - javascripts/tools/menu-button.js  # shows the left panel on the Tools page
   - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
 extra_css:
   - stylesheets/extra.css

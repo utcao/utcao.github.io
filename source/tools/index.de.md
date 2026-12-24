@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # Tools
 
 Kleine Werkzeuge, die direkt im Browser laufen. Deine Eingaben werden weder gespeichert noch übertragen.
