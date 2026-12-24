@@ -1,4 +1,4 @@
 dna, sheep, fly, muscle, microscope: Twemoji 16.0.1, https://github.com/jdecked/twemoji
   Copyright Twitter, Inc. and other contributors, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 dice, bell-curve: Material Design Icons, https://pictogrammers.com, Apache License 2.0. Changed: white.
-ripple: Simple Icons, https://simpleicons.org, CC0 1.0. Changed: white.
+ripple: drawn for this website.
