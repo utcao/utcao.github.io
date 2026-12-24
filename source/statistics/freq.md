@@ -50,7 +50,7 @@ cdf 累积分布函数
 
 
 如图，第六次的CI没有覆盖到均值
-![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622188498902-7326997f-1cd0-4664-875c-eff3d85ef467.png#clientId=uc20a00e0-8930-4&from=paste&height=312&id=u6645fc1d&margin=%5Bobject%20Object%5D&name=image.png&originHeight=624&originWidth=613&originalType=binary&ratio=1&size=120713&status=done&style=none&taskId=u2e246e7f-a8ce-4431-bb13-34701f2af4e&width=306.5)
+![image.png](../images/freq/1622188498902-7326997f-1cd0-4664-875c-eff3d85ef467.png)
 t-检验：原来William Sealy Gosset 在啤酒厂质检工作发现 z-score太保守了，会造成浪费。所以计算了t统计量。使用了student 笔名。，
 #### CI for the proportions
 例子：端粒酶是一种核蛋白多聚酶，通过追加TTAGGG到端粒末端维持端粒长度。
@@ -110,7 +110,7 @@ N(0,1)$$
 
 
 
-![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622429609977-c07e95a7-3df6-46cc-a1ba-0dfb53b18963.png#clientId=u5ba9a310-221a-4&from=paste&height=205&id=u74bf0686&margin=%5Bobject%20Object%5D&name=image.png&originHeight=409&originWidth=1111&originalType=binary&ratio=1&size=756862&status=done&style=none&taskId=uae5af3a2-144a-42d0-89ff-4c8463dbe25&width=555.5)
+![image.png](../images/freq/1622429609977-c07e95a7-3df6-46cc-a1ba-0dfb53b18963.png)
 #### 均值假设检验 - 印度裔妇女BMI
 美国的印度裔妇女检测出糖尿病的BMI 和妇女BMI均值（26.5）是否一样？
 
@@ -134,7 +134,7 @@ N(0,1)$$
 
 ​
 
-![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622427417218-10ad1a6d-9fae-4491-9a96-2dff8bddd3ed.png#clientId=u5ba9a310-221a-4&from=paste&height=302&id=ubdad1627&margin=%5Bobject%20Object%5D&name=image.png&originHeight=604&originWidth=710&originalType=binary&ratio=1&size=135936&status=done&style=none&taskId=u23f7d040-8ce3-4b90-8106-874d6606c77&width=355)
+![image.png](../images/freq/1622427417218-10ad1a6d-9fae-4491-9a96-2dff8bddd3ed.png)
 #### single proportion
 背景: 2001年以后, CML(白血病患者) 服用lmatinib 之后,8年生存率87%(361/415). 而1990年以前,患者8年存活率20%, 1991-2000年 为45%.
 
@@ -205,9 +205,9 @@ N(0,1)$$
       1. $$\overline{X}_{12} \sim 
 (\mu_1-\mu_2,\sigma_1^2/n_1+\sigma_2^2/n_2)$$
    2. t 统计量, 自由度为 $$t_{n1+n2-2}$$
-      1. ![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622445206788-cbe81103-1bcd-4992-afb2-39c70f3b943f.png#clientId=ub20c40ad-0b04-4&from=paste&height=47&id=u36895e03&margin=%5Bobject%20Object%5D&name=image.png&originHeight=93&originWidth=852&originalType=binary&ratio=1&size=144436&status=done&style=none&taskId=ucda694d9-f7fd-4365-b76e-ce26b50e172&width=426)
+      1. ![image.png](../images/freq/1622445206788-cbe81103-1bcd-4992-afb2-39c70f3b943f.png)
    3. 近似的t统计量,自由度见如下公式
-      1. ![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622445688987-4fdee734-d85a-4b8a-8b0b-3cd7284c9286.png#clientId=ub20c40ad-0b04-4&from=paste&height=102&id=u20f2fe7f&margin=%5Bobject%20Object%5D&name=image.png&originHeight=203&originWidth=451&originalType=binary&ratio=1&size=157765&status=done&style=none&taskId=ucb56fb14-c8ab-4c5b-9379-f47418ab78a&width=225.5)
+      1. ![image.png](../images/freq/1622445688987-4fdee734-d85a-4b8a-8b0b-3cd7284c9286.png)
 3. 选择显著水平 0.01
 3. 确定critical value 
    1. $$P=(|Z| > C_{cri,0.01}) = 0.01$$, $$C_{cri,0.01} = 2.58$$
@@ -238,9 +238,9 @@ t检验, 重要的假设就是不是正态分布. 当数据**不符合正态分�
 举例: t检验用在非正态分布上, 功效不如 非参数检验
 
 - 异常值
-   - ![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622446163392-e15266c0-25fa-4548-9b14-736bb1265077.png#clientId=ub20c40ad-0b04-4&from=paste&height=249&id=u81c2d00d&margin=%5Bobject%20Object%5D&name=image.png&originHeight=497&originWidth=998&originalType=binary&ratio=1&size=856611&status=done&style=none&taskId=ud70879a2-9ca9-46b9-b0b4-4b39afd752a&width=499)
+   - ![image.png](../images/freq/1622446163392-e15266c0-25fa-4548-9b14-736bb1265077.png)
 - 分布太宽
-   - ![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622446259091-d1af0e62-4824-4833-a305-3154fe2b90c4.png#clientId=ub20c40ad-0b04-4&from=paste&height=261&id=u2cc4a39d&margin=%5Bobject%20Object%5D&name=image.png&originHeight=521&originWidth=1149&originalType=binary&ratio=1&size=647152&status=done&style=none&taskId=u7976c7ee-c87d-4382-b6b8-1ca34552385&width=574.5)
+   - ![image.png](../images/freq/1622446259091-d1af0e62-4824-4833-a305-3154fe2b90c4.png)
 #### 什么时候用非参数检验
 
 - 符合参数假设检验的时候(if parameter assumpations largely holds),用参数
@@ -260,11 +260,11 @@ t检验, 重要的假设就是不是正态分布. 当数据**不符合正态分�
 - 基本思路:  X 在坐标轴上排布,然后一侧记为`X` 关于$$\theta$$投射至对侧记为`Y`, 然后对-X Y 进行排序,加和. 比较两个加和,来判断是否对称
    - 如果差不多,对称
    - 如果排序加和 $$Y>\frac{n(n+1)}{4}$$, $$\theta > 0$$
-   - ![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622447186481-b74f0b6f-03d4-4e53-a5a9-2dadf8fb45fa.png#clientId=ub20c40ad-0b04-4&from=paste&height=117&id=ud31aabc5&margin=%5Bobject%20Object%5D&name=image.png&originHeight=233&originWidth=709&originalType=binary&ratio=1&size=292440&status=done&style=none&taskId=u5a18aeae-c15f-440d-ad4a-18621278024&width=354.5)
+   - ![image.png](../images/freq/1622447186481-b74f0b6f-03d4-4e53-a5a9-2dadf8fb45fa.png)
 - 过程: 数学化表示
-   - ![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622447677339-5663ec8d-7683-4f37-8e50-f5a06ae3584c.png#clientId=ub20c40ad-0b04-4&from=paste&height=340&id=u4ceb69a2&margin=%5Bobject%20Object%5D&name=image.png&originHeight=680&originWidth=1256&originalType=binary&ratio=1&size=1392551&status=done&style=none&taskId=u54ffed1d-6ad3-48ff-a631-c37c6acdf45&width=628)
+   - ![image.png](../images/freq/1622447677339-5663ec8d-7683-4f37-8e50-f5a06ae3584c.png)
 - 均值和方差都可以计算
-   - ![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622447758863-14f9ab66-47b3-4282-a0d7-19b5cc2e5407.png#clientId=ub20c40ad-0b04-4&from=paste&height=333&id=u08019b13&margin=%5Bobject%20Object%5D&name=image.png&originHeight=665&originWidth=1156&originalType=binary&ratio=1&size=1202543&status=done&style=none&taskId=u7e6b159e-5e01-4863-b9e5-2b7cf0be2aa&width=578)
+   - ![image.png](../images/freq/1622447758863-14f9ab66-47b3-4282-a0d7-19b5cc2e5407.png)
 
 
 
@@ -272,7 +272,7 @@ t检验, 重要的假设就是不是正态分布. 当数据**不符合正态分�
 
 - 看配对样本差$$X-Y =0$$
 - 转换成 **单样本**的情形
-- ![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622448037945-2e8e175f-0526-470b-bd4f-939005bea39e.png#clientId=ub20c40ad-0b04-4&from=paste&height=245&id=u9f17fc74&margin=%5Bobject%20Object%5D&name=image.png&originHeight=489&originWidth=1231&originalType=binary&ratio=1&size=997391&status=done&style=none&taskId=u600d108e-9c77-4bff-b523-65e59c5a52f&width=615.5)
+- ![image.png](../images/freq/1622448037945-2e8e175f-0526-470b-bd4f-939005bea39e.png)
 #### 两组非配对样本的wilcox
 
 - 看二维平面分布**平移量**$$\delta = 0$$;  或者说均值/期望 是一样的
@@ -296,7 +296,7 @@ N(0,1)$$
 pwilcox()
 ```
 
-- ![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622448024788-a85b90ac-d788-4d3e-99db-d887a154fc07.png#clientId=ub20c40ad-0b04-4&from=paste&height=376&id=u2591392d&margin=%5Bobject%20Object%5D&name=image.png&originHeight=752&originWidth=1345&originalType=binary&ratio=1&size=1671573&status=done&style=none&taskId=ue466309f-4634-4472-8368-187834179d2&width=672.5)
+- ![image.png](../images/freq/1622448024788-a85b90ac-d788-4d3e-99db-d887a154fc07.png)
 
 
 
@@ -316,8 +316,8 @@ pwilcox()
 ### 非参数相关性: pearson
 关于pearson相关：
 
-- ![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622528106865-9a651e9d-54b2-4593-a3de-4274fe22cb9d.png#clientId=ub8a5daf2-e300-4&from=paste&height=103&id=u16b589a2&margin=%5Bobject%20Object%5D&name=image.png&originHeight=103&originWidth=297&originalType=binary&ratio=1&size=58796&status=done&style=none&taskId=ue271c6a0-99c7-4f92-8304-869c67b494b&width=297)
-- 样本内计算公式：![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622528133650-84b9a7d9-a404-42ad-bef0-3c7e724e65bd.png#clientId=ub8a5daf2-e300-4&from=paste&height=114&id=u53dec0ab&margin=%5Bobject%20Object%5D&name=image.png&originHeight=114&originWidth=697&originalType=binary&ratio=1&size=130612&status=done&style=none&taskId=u1da58e9a-7f7d-4374-8504-059ca0fec2e&width=697)
+- ![image.png](../images/freq/1622528106865-9a651e9d-54b2-4593-a3de-4274fe22cb9d.png)
+- 样本内计算公式：![image.png](../images/freq/1622528133650-84b9a7d9-a404-42ad-bef0-3c7e724e65bd.png)
 - 缺点：
    - 只能捕捉线性相关
    - 只能用于两组定量数据
@@ -326,14 +326,14 @@ pwilcox()
 #### Kendall' $$\tau$$
 
 - 思考：两点之间的坐标
-   - ![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622530814549-3d8f2951-653d-4bca-901c-ec4193ddeb2b.png#clientId=ub8a5daf2-e300-4&from=paste&height=179&id=ud881bd49&margin=%5Bobject%20Object%5D&name=image.png&originHeight=358&originWidth=1001&originalType=binary&ratio=1&size=617990&status=done&style=none&taskId=u5a5f0c13-c94e-4e37-9c84-7cd676a06f5&width=501)
+   - ![image.png](../images/freq/1622530814549-3d8f2951-653d-4bca-901c-ec4193ddeb2b.png)
 - 计算统计量$$\tau$$， 来估计上图的划线部分
    - 第一步：取出所有大于零的pair（$$C_n^2$$组合）， 加起来
    - 第二步：$$\tau=K/C_n^2$$
-   - ![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622530873327-d519261a-6ff5-4b7f-b3fa-bcff162e10f9.png#clientId=ub8a5daf2-e300-4&from=paste&height=111&id=u77c52f58&margin=%5Bobject%20Object%5D&name=image.png&originHeight=222&originWidth=973&originalType=binary&ratio=1&size=359636&status=done&style=none&taskId=u52b8ca87-4905-4e45-b16c-4fbd2111df1&width=487)
+   - ![image.png](../images/freq/1622530873327-d519261a-6ff5-4b7f-b3fa-bcff162e10f9.png)
    - 零假设下，两者独立，可以计算出期望，方差：
-      - ![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622531651099-197fc333-50b5-4512-8291-a59f4edaa65b.png#clientId=ub8a5daf2-e300-4&from=paste&height=116&id=ud51c0028&margin=%5Bobject%20Object%5D&name=image.png&originHeight=232&originWidth=561&originalType=binary&ratio=1&size=205381&status=done&style=none&taskId=u0a3ffed2-abb2-4445-ab48-26bc29328ce&width=281)
-      - ![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622531671288-bf41c1ad-fe49-4699-ac25-be31e7ad6e6a.png#clientId=ub8a5daf2-e300-4&from=paste&height=168&id=u13b1dd97&margin=%5Bobject%20Object%5D&name=image.png&originHeight=168&originWidth=1229&originalType=binary&ratio=1&size=359071&status=done&style=none&taskId=u3dcff521-2b78-4bde-953a-bee4049d9e5&width=1229)
+      - ![image.png](../images/freq/1622531651099-197fc333-50b5-4512-8291-a59f4edaa65b.png)
+      - ![image.png](../images/freq/1622531671288-bf41c1ad-fe49-4699-ac25-be31e7ad6e6a.png)
       - 
 
 #### Spearman'$$rho$$
@@ -345,14 +345,14 @@ pwilcox()
 
 #### 例子：相关系数
 背景：药物处理的细胞实验和病人的情况之间的相关。一组数量性状，一组等级性状，使用非参数检验。
-![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622532346579-07c98d0c-1289-411b-920a-b2e844b65b14.png#clientId=ub8a5daf2-e300-4&from=paste&height=740&id=u0b9992da&margin=%5Bobject%20Object%5D&name=image.png&originHeight=740&originWidth=1359&originalType=binary&ratio=1&size=1362239&status=done&style=none&taskId=u9beb13fd-372f-4677-992b-69383a9f83e&width=1359)
+![image.png](../images/freq/1622532346579-07c98d0c-1289-411b-920a-b2e844b65b14.png)
 
 
 #### R
 
 - 由于后面`geom_jitter()`， 设置参数`outlier.shape=NA`，避免异常值重复画
 
-![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622532868962-c8336f4a-0103-460b-bcd0-e536382bd822.png#clientId=ub8a5daf2-e300-4&from=paste&height=102&id=ub7d3e289&margin=%5Bobject%20Object%5D&name=image.png&originHeight=102&originWidth=1041&originalType=binary&ratio=1&size=63957&status=done&style=none&taskId=ud69c39b1-1c30-4d30-9cb0-ef7e0199730&width=1041) 
+![image.png](../images/freq/1622532868962-c8336f4a-0103-460b-bcd0-e536382bd822.png) 
 ### Boostrap：自助法
 
 - 作者：Efron 1979年发表（前人有类似的方法：permutation）
@@ -363,7 +363,7 @@ pwilcox()
 求积分比较困难，那么就用不断抽样，累计来进行替代。根据大数定律， 只要抽样次数足够多，就会依概率收敛。（前提是：从Fx的“**光滑的**”密度函数$$f(x)$$可以进行**抽样**，比如正态分布，均匀分布）
 
 - 理解：积分 $$\phi(x).f(x)$$ 这个乘积不断累加。$$\int dx  \sim \sum$$
-- ![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622535463018-276f7e1e-d205-4dca-8b3b-4ab1665e937f.png#clientId=ub8a5daf2-e300-4&from=paste&height=113&id=u8930de85&margin=%5Bobject%20Object%5D&name=image.png&originHeight=226&originWidth=1184&originalType=binary&ratio=1&size=481502&status=done&style=none&taskId=u577d4ce1-cf97-4f72-aed8-71665117bf9&width=592)
+- ![image.png](../images/freq/1622535463018-276f7e1e-d205-4dca-8b3b-4ab1665e937f.png)
 
 
 
@@ -375,7 +375,7 @@ N(\theta+\beta,v)$$ ,
    - 假设$$\beta,v$$ 已知， 计算$$\theta$$的置信区间：$$t - 
 \beta \pm Z_{\alpha/2}.v^{1/2}$$
       - $$Z_{\alpha/2}$$ 是标准正态分布的 alpha/2-分位数
-   - ![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622552410266-83383ac6-db6a-463d-9659-cbb508a93369.png#clientId=uff2726b0-3f68-4&from=paste&height=64&id=u452541cc&margin=%5Bobject%20Object%5D&name=image.png&originHeight=128&originWidth=1238&originalType=binary&ratio=1&size=261999&status=done&style=none&taskId=ub9ac4283-376e-4093-afc2-00716698f88&width=619)
+   - ![image.png](../images/freq/1622552410266-83383ac6-db6a-463d-9659-cbb508a93369.png)
       - 利用bootstrap 得到的期望和方差，来替代$$\beta,v$$。其中$$E(T^*|Y)$$ 也就是指给定数据的条件下，bootstrap 得到的期望
 
 
@@ -383,7 +383,7 @@ N(\theta+\beta,v)$$ ,
 - 基于分位数:
    - 直接估计T的分位数  $$q_{1-\alpha/2},q_{\alpha/2}$$   (但是不准确， R 抽样的次数也要增大 > 1000)
    - Basic bootstrap CI： 考虑 $$T-\theta$$ （当前样本 - 总体均值（未知）），但是更加robust
-      - ![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622553233171-c3680504-5146-464c-b30a-d1e5224b89c9.png#clientId=uff2726b0-3f68-4&from=paste&height=25&id=uf478510b&margin=%5Bobject%20Object%5D&name=image.png&originHeight=50&originWidth=810&originalType=binary&ratio=1&size=75479&status=done&style=none&taskId=uf301543f-282b-458d-b57c-3761a0050ec&width=405)
+      - ![image.png](../images/freq/1622553233171-c3680504-5146-464c-b30a-d1e5224b89c9.png)
       - 再估计R足够大的情况下的分位数
    - Studentized bootstrap CI: 类比上一个，考虑一个pivotal quantity(分布取决于未知参数) $$\frac{T-\mu}
 {\sqrt{S_n^2}/n} \sim
@@ -428,7 +428,7 @@ boot(dta,statistic = summary.boot,R=1999, stype="1")
 ### 多重假设检验
 现实需求: 
 比如GWAS: 需要进行十万或者百万级别次检验.
-![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622449636346-b8802b81-8052-4471-8518-24fed0c788a7.png#clientId=ub20c40ad-0b04-4&from=paste&height=288&id=u051dd3a4&margin=%5Bobject%20Object%5D&name=image.png&originHeight=575&originWidth=1223&originalType=binary&ratio=1&size=1181385&status=done&style=none&taskId=u29dc1ced-8b45-4dd1-b176-a4d569a9d40&width=612)
+![image.png](../images/freq/1622449636346-b8802b81-8052-4471-8518-24fed0c788a7.png)
 
 - 控制Ⅰ类错误的办法：
    - Family-wise error rate FWER：**至少犯一次**Ⅰ类错误（太保守）
@@ -489,7 +489,7 @@ y_i - b_0 - b_1x_{i1} - \dots - b_px_{ip}$$
    - 由于Error $$\sim i.i.d $$ 正态， 那么估计的参数  $$\hat{\beta} \sim N(\beta,\Sigma)$$, where  $$\Sigma = (X^TX)\sigma^2
 $$
       - $$\hat{\Sigma} = (X^TX)\hat{\sigma^2}$$,   带入方差估计值，得到协方差矩阵的估计值 Sigma
-      - ![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622601891635-74f7ce77-65ed-4d1a-bad2-44bbbc9f41d9.png#clientId=u6c280a43-4225-4&from=paste&height=108&id=uea7bcead&margin=%5Bobject%20Object%5D&name=image.png&originHeight=216&originWidth=1088&originalType=binary&ratio=1&size=429463&status=done&style=none&taskId=u8761f3dd-4cfe-4b15-b585-d6757e277bb&width=544)
+      - ![image.png](../images/freq/1622601891635-74f7ce77-65ed-4d1a-bad2-44bbbc9f41d9.png)
 - **R square **模型解释度：
    - $$R^2 = \frac
 {\sum\nolimits_{i=1}^n 
@@ -506,12 +506,12 @@ $$
       - 后面的分数可看成Ratio
 - 检验假设 - 残差图
    - 如果假设正确，残差服从正态分布， 与预测值无关
-   - ![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622602980399-e866c7fb-16a9-4fae-94a9-65c357d52514.png#clientId=u6c280a43-4225-4&from=paste&height=287&id=ubd1e297c&margin=%5Bobject%20Object%5D&name=image.png&originHeight=287&originWidth=1207&originalType=binary&ratio=1&size=634777&status=done&style=none&taskId=u26a502ad-280d-4e0d-b642-db30d66e10b&width=1207)
+   - ![image.png](../images/freq/1622602980399-e866c7fb-16a9-4fae-94a9-65c357d52514.png)
 - 残差图举例
    - 不是线性
-      - ![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622603167680-046bd0e8-8950-4bcc-b38e-9af55e79977f.png#clientId=u6c280a43-4225-4&from=paste&height=203&id=u2fe03326&margin=%5Bobject%20Object%5D&name=image.png&originHeight=406&originWidth=825&originalType=binary&ratio=1&size=230382&status=done&style=none&taskId=u5ce048e3-5858-4b2e-a33c-3925bd3bae9&width=413)
+      - ![image.png](../images/freq/1622603167680-046bd0e8-8950-4bcc-b38e-9af55e79977f.png)
    - 不等方差： 线性关系是对的，但是残差不是同方差的
-      - ![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622603194786-3c70af24-aedb-4b74-a27c-bc80846311ca.png#clientId=u6c280a43-4225-4&from=paste&height=184&id=u7e5ed01f&margin=%5Bobject%20Object%5D&name=image.png&originHeight=367&originWidth=805&originalType=binary&ratio=1&size=189079&status=done&style=none&taskId=u86b060a3-5799-46e3-812f-ab7ba19be67&width=403)
+      - ![image.png](../images/freq/1622603194786-3c70af24-aedb-4b74-a27c-bc80846311ca.png)
 ## 方差分析： 分类变量
 
 
@@ -549,20 +549,20 @@ SST=SSM+SSE
 
 ### one way annova
 
-- 模型：![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622604174271-6a709df3-f891-4d80-b429-ab141887ad60.png#clientId=u6c280a43-4225-4&from=paste&height=24&id=u31b15fff&margin=%5Bobject%20Object%5D&name=image.png&originHeight=47&originWidth=720&originalType=binary&ratio=1&size=72756&status=done&style=none&taskId=u2deb5db5-fc37-42a2-8392-447ef2d854e&width=360)
+- 模型：![image.png](../images/freq/1622604174271-6a709df3-f891-4d80-b429-ab141887ad60.png)
 - 分类变量（比如男女），$$\mu, \alpha_1, \alpha_2 $$不会同时存在，因此$$\mu
 $$ 男女同一的截距...需要进行限制
    - 设置 k个不同的哑变量， 男女分别设置对应的截距
    - （**用的多**）设置$$\alpha_k = 0$$, 其他参数意义对应发生改变。
       - $$\mu $$ 代表女性平均身高 ， 而$$\alpha_1$$ 对应男性平均身高 - 女性平均身高
-   - 目前不用：![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622604497968-b4db6b63-d5de-4e69-82dd-075c9dfc5ae1.png#clientId=u6c280a43-4225-4&from=paste&height=27&id=ucfd8ac7c&margin=%5Bobject%20Object%5D&name=image.png&originHeight=54&originWidth=1100&originalType=binary&ratio=1&size=122015&status=done&style=none&taskId=ue3b183e3-51c5-4762-b40b-24f7ffc4bf8&width=550)
+   - 目前不用：![image.png](../images/freq/1622604497968-b4db6b63-d5de-4e69-82dd-075c9dfc5ae1.png)
 - 同上：总方差 SST = 组间方差 SSB + 组内方差 SSE （error）
 - 计算F 统计量 $$F = 
 \frac{SSB/(k-1)}
 {SSE/(n-k)} =
 MSB/MSE$$
    - 前提假设：和线性模型一样
-   - ![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622618122827-45253873-2c0a-4605-adb8-beea1e4f39b6.png#clientId=u488a8bbc-3ee7-4&from=paste&height=172&id=u6ca6730a&margin=%5Bobject%20Object%5D&name=image.png&originHeight=344&originWidth=844&originalType=binary&ratio=1&size=552991&status=done&style=none&taskId=u627656e8-9b94-4e79-a83e-5942eb1ca8e&width=422)
+   - ![image.png](../images/freq/1622618122827-45253873-2c0a-4605-adb8-beea1e4f39b6.png)
 - 多重比较 multiple comparisons
    - 一个： t检验
    - 少：Benforroni
@@ -571,7 +571,7 @@ MSB/MSE$$
       - 样本内 R = 极大值 - 极小值
 ### two way annova
 
-- 模型：![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1622619087983-0aa11183-a281-4b86-9fc4-8bd2d117b233.png#clientId=u488a8bbc-3ee7-4&from=paste&height=96&id=uac6c44bc&margin=%5Bobject%20Object%5D&name=image.png&originHeight=191&originWidth=1143&originalType=binary&ratio=1&size=453581&status=done&style=none&taskId=uec23df51-844f-41d1-bf93-008a43b3d19&width=572)
+- 模型：![image.png](../images/freq/1622619087983-0aa11183-a281-4b86-9fc4-8bd2d117b233.png)
 #### R
 
 - 因变量有顺序要求：当design.matrix 正交的时候，效应不会变化；
@@ -615,13 +615,13 @@ ab1ine(h=0)
 ​
 
 总结$$p56$$：
-![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1623053203811-ede72c87-2e8d-4ba6-963f-3bbd5db64d34.png#clientId=u33096cff-2f5f-4&from=paste&height=320&id=ue79b48f1&margin=%5Bobject%20Object%5D&name=image.png&originHeight=639&originWidth=1288&originalType=binary&ratio=2&size=1601486&status=done&style=none&taskId=u4ca6f276-b660-468c-826f-5af9125d003&width=644)
+![image.png](../images/freq/1623053203811-ede72c87-2e8d-4ba6-963f-3bbd5db64d34.png)
 ### 指数族 Exponential family
 
 
 **密度函数**形如:
 
-- ![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1623051142363-697bcad2-8c73-4661-a23f-e7c43190665a.png#clientId=uc7f4cd7f-472c-4&from=paste&height=57&id=ub309fd3c&margin=%5Bobject%20Object%5D&name=image.png&originHeight=114&originWidth=504&originalType=binary&ratio=2&size=138405&status=done&style=none&taskId=u1c3687aa-0f2c-469f-a52b-7c398fe63a2&width=252)
+- ![image.png](../images/freq/1623051142363-697bcad2-8c73-4661-a23f-e7c43190665a.png)
 - 一定条件下满足，推理见p55
    - $$b^{'}_\theta = 
 E(Y) = \mu $$
@@ -635,12 +635,12 @@ V(\mu) \phi$$ ,
 正态分布就是典型的指数族
 
 - $$\sigma=\mu$$, 
-- ![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1623051063031-f5a75e8d-6a8b-4705-9b4e-affaa6045335.png#clientId=uc7f4cd7f-472c-4&from=paste&height=147&id=ubdde8ede&margin=%5Bobject%20Object%5D&name=image.png&originHeight=294&originWidth=543&originalType=binary&ratio=2&size=281654&status=done&style=none&taskId=u046721cc-563a-4ed9-bb5a-942193ee807&width=271.5)
+- ![image.png](../images/freq/1623051063031-f5a75e8d-6a8b-4705-9b4e-affaa6045335.png)
 ### 常见的指数族
 
 - 包括：二项分布，正态分布，泊松分布，Gamma分布，负二项分布等
 - 不包括： t分布
-- ![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1623053063613-f2690429-69d0-4112-88b8-4da00dd0fa7b.png#clientId=u33096cff-2f5f-4&from=paste&height=310&id=u0c3cfcd6&margin=%5Bobject%20Object%5D&name=image.png&originHeight=619&originWidth=1107&originalType=binary&ratio=2&size=1343472&status=done&style=none&taskId=uc70460c3-36b1-4ce9-baf9-9ab596d7b16&width=553.5)
+- ![image.png](../images/freq/1623053063613-f2690429-69d0-4112-88b8-4da00dd0fa7b.png)
 
 
 
@@ -652,8 +652,8 @@ f_{\theta_i}(y_i)$$
    - **似然函数** =  联合分布 =  密度函数全部直接相乘（因为独立）
    - 已知y情况下， 极大化估计
 - log似然 因为log是单调函数，所以极大值不受log影响
-   - ![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1623054677205-1e0ea8af-fff0-48d5-9fc5-5a0ae0d304fc.png#clientId=u33096cff-2f5f-4&from=paste&height=43&id=ucb85e84f&margin=%5Bobject%20Object%5D&name=image.png&originHeight=86&originWidth=908&originalType=binary&ratio=2&size=167612&status=done&style=none&taskId=u18a1f431-ad12-47cd-8267-714203b9a6c&width=454)
-   - ![image.png](https://cdn.nlark.com/yuque/0/2021/png/713774/1623054704947-e8756dd6-a184-4506-877f-77653fed9c4a.png#clientId=u33096cff-2f5f-4&from=paste&height=41&id=u7a1d2c24&margin=%5Bobject%20Object%5D&name=image.png&originHeight=82&originWidth=604&originalType=binary&ratio=2&size=92193&status=done&style=none&taskId=uccc0c554-4d53-4af3-ad88-88df1ab853f&width=302)
+   - ![image.png](../images/freq/1623054677205-1e0ea8af-fff0-48d5-9fc5-5a0ae0d304fc.png)
+   - ![image.png](../images/freq/1623054704947-e8756dd6-a184-4506-877f-77653fed9c4a.png)
 - 求导数为零  
 
 
