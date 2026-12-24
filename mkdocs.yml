@@ -5,10 +5,14 @@ nav:
   - Statistics:
     - Freqentists: statistics/freq.md
     - Bayesian: statistics/bayesian.md
-  - Languages:
-    - R: languages/R.md
-    - Python: languages/Python.md
   - ThisWeb: builtThisWeb.md
+# Unfinished pages: visible in `mkdocs serve`, not published.
+# To publish one, remove it here and add it to nav.
+draft_docs: |
+  /languages/R.md
+  /languages/Python.md
+  /notebooks/rosalind.md
+
 extra:
   analytics:
     provider: google
@@ -83,7 +87,6 @@ plugins:
         Statistics: 统计学
         Freqentists: 频率学派
         Bayesian: 贝叶斯
-        Languages: 编程语言
         ThisWeb: 关于本站
     - locale: de
       name: Deutsch
@@ -94,7 +97,6 @@ plugins:
         Statistics: Statistik
         Freqentists: Frequentistisch
         Bayesian: Bayessch
-        Languages: Programmiersprachen
         ThisWeb: Über diese Website
 #plugins:
 #  - search:
