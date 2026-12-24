@@ -130,6 +130,7 @@
         end = Date.now() + left;
         ticker = setInterval(tick, 200);
         alarm.plan(left / 1000);
+        window.countEvent("use-timer");
       }
       show();
     });
