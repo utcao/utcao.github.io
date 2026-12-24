@@ -40,3 +40,41 @@
 }
 .tool-result { min-height: 1.5em; font-weight: 700; }
 .md-typeset .tool-note { margin: 0; font-size: 0.65rem; color: var(--md-default-fg-color--light); }
+
+/* Clock and timer */
+.tool-time {
+  font-size: 2.4rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.tool-date { min-height: 1.6em; text-align: center; }
+.tool-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4rem;
+  margin: 0.6rem 0;
+}
+.md-typeset .tool-buttons .md-button { padding: 0.3em 0.9em; font-size: 0.7rem; cursor: pointer; }
+.tool-stage.is-done .tool-time { color: #e65100; }
+
+/* The same part of the card on the full screen */
+.tool-stage.is-full {
+  position: fixed;
+  z-index: 100;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #000;
+  color: #fff;
+}
+.tool-stage.is-full .tool-time { font-size: min(18vw, 60vh); line-height: 1.1; }
+.tool-stage.is-full .tool-date { font-size: max(1rem, 3vw); }
+.md-typeset .tool-stage.is-full .md-button { border-color: #888; background: transparent; color: #ccc; }
+.md-typeset .tool-stage.is-full .md-button:is(:hover, :focus) { border-color: #fff; color: #fff; }
+.tool-stage.is-full.is-done { background: #bf360c; }
+.tool-stage.is-full.is-done .tool-time { color: #fff; }
