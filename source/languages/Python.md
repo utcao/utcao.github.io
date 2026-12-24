@@ -1,7 +1,7 @@
 # Machine Learning
 ## traditional
 
-### generlize linear model
+### Generalized linear model
 
 ### Mixed effected
 

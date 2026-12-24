@@ -3,7 +3,7 @@ nav:
 - Home: index.md
 - Blogs:
   - Statistics:
-    - Freqentists: statistics/freq.md
+    - Frequentists: statistics/freq.md
     - Bayesian: statistics/bayesian.md
   - ThisWeb: builtThisWeb.md
 # Unfinished pages: visible in `mkdocs serve`, not published.
@@ -84,7 +84,7 @@ plugins:
         Home: 首页
         Blogs: 博客
         Statistics: 统计学
-        Freqentists: 频率学派
+        Frequentists: 频率学派
         Bayesian: 贝叶斯
         ThisWeb: 关于本站
     - locale: de
@@ -94,7 +94,7 @@ plugins:
         Home: Startseite
         Blogs: Blog
         Statistics: Statistik
-        Freqentists: Frequentistisch
+        Frequentists: Frequentistisch
         Bayesian: Bayessch
         ThisWeb: Über diese Website
 #plugins:

@@ -1,4 +1,4 @@
-# Refence
+# Reference
 ## Git
 
 1. [Git使用总结(包含Git Bash和Git GUI的使用)](https://blog.csdn.net/KevinDGK/article/details/51606925?spm=1001.2014.3001.5502)
@@ -13,7 +13,7 @@
 
 ## mkdocs
 
-### Tutrial
+### Tutorial
 1. [Blog_Mkdocs 配置和使用](https://www.xncoding.com/2020/03/01/tool/mkdocs.html)
 2. [少数派_MkDocs 快速上手指南](https://sspai.com/prime/story/mkdocs-primer)
 ### other might help
