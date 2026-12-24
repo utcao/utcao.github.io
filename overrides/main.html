@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{# Shown on every page whose .md file starts with "missing_images: true". #}
+{% block content %}
+{% if page.meta and page.meta.missing_images %}
+{% set notices = {
+  "en": ["Some pictures on this page are missing",
+         "These notes were first written on Yuque (语雀), and the pictures are still stored there. Yuque blocks other websites from displaying its pictures, so they appear broken here. The text is not affected."],
+  "zh": ["本页部分图片无法显示",
+         "这些笔记最初写在语雀上，图片仍存放在语雀的服务器。语雀的防盗链机制禁止其他网站引用其图片，因此图片在这里无法显示。文字内容不受影响。"],
+  "de": ["Einige Bilder auf dieser Seite fehlen",
+         "Diese Notizen wurden ursprünglich auf Yuque (语雀) geschrieben, und die Bilder liegen noch dort. Yuque verhindert, dass andere Websites seine Bilder anzeigen, deshalb erscheinen sie hier nicht. Der Text ist davon nicht betroffen."]
+} %}
+{% set notice = notices.get(config.theme.language, notices["en"]) %}
+<div class="missing-images" role="note">
+  <p class="missing-images__title">⚠ {{ notice[0] }}</p>
+  <p>{{ notice[1] }}</p>
+</div>
+{% endif %}
+{{ super() }}
+{% endblock %}
