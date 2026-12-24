@@ -1,6 +1,6 @@
 # 个人简介
 
-utao.cho.cau@outlook.com | [github](https://github.com/utcao) | [pubmed](https://pubmed.ncbi.nlm.nih.gov/?term=yutao+cao%5Bfau%5D+china+agricultural+university%5Baffiliation%5D)
+cao.yt@outlook.com | [github](https://github.com/utcao) | [pubmed](https://pubmed.ncbi.nlm.nih.gov/?term=yutao+cao%5Bfau%5D+china+agricultural+university%5Baffiliation%5D)
 
 我是浙江大学医学院的科研助理，主要研究自身免疫性疾病中的体细胞突变图谱，并建立数据库，以进一步筛选肝脏疾病中的重要调控元件。研究生期间，我的工作包括表观基因组学分析，以及肌肉中 DNA 甲基化与转录组之间的相互作用。
 

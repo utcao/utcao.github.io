@@ -1,6 +1,6 @@
 # Über mich
 
-utao.cho.cau@outlook.com | [github](https://github.com/utcao) | [pubmed](https://pubmed.ncbi.nlm.nih.gov/?term=yutao+cao%5Bfau%5D+china+agricultural+university%5Baffiliation%5D)
+cao.yt@outlook.com | [github](https://github.com/utcao) | [pubmed](https://pubmed.ncbi.nlm.nih.gov/?term=yutao+cao%5Bfau%5D+china+agricultural+university%5Baffiliation%5D)
 
 Ich bin wissenschaftliche Hilfskraft (Research Assistant) an der Medizinischen Fakultät der Zhejiang-Universität. Mein Schwerpunkt liegt auf der Landschaft somatischer Mutationen bei Autoimmunerkrankungen sowie auf dem Aufbau einer Datenbank zur Priorisierung regulatorischer Elemente bei Lebererkrankungen. In meinem Masterstudium habe ich mich mit Epigenomik und dem Zusammenspiel von DNA-Methylierung und Transkriptom im Muskel beschäftigt.
 

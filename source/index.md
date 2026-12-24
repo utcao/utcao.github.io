@@ -1,6 +1,6 @@
 # Personal Info
 
-utao.cho.cau@outlook.com | [github](https://github.com/utcao) | [pubmed](https://pubmed.ncbi.nlm.nih.gov/?term=yutao+cao%5Bfau%5D+china+agricultural+university%5Baffiliation%5D)
+cao.yt@outlook.com | [github](https://github.com/utcao) | [pubmed](https://pubmed.ncbi.nlm.nih.gov/?term=yutao+cao%5Bfau%5D+china+agricultural+university%5Baffiliation%5D)
 
 I am a research assistant at the Zhejiang University School of Medicine. My major research work focus on landscape of somatic mutation in autoimmune disease, as well as establishing a database to further prioritize regulation elements in liver disease. My postgraduate work includes analysis of epigenomics, interplay between DNA methylation and transcriptome in muscle.
 
