@@ -17,6 +17,14 @@
         <xhtml:link rel="alternate" hreflang="zh" href="Nonezh/builtThisWeb/"/>
     </url>
     <url>
+        <loc>Noneprivacy/</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="Noneprivacy/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="Nonede/privacy/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="Nonezh/privacy/"/>
+    </url>
+    <url>
         <loc>Nonenotebooks/inCommonUse/</loc>
         <lastmod>2026-12-24</lastmod>
         <changefreq>daily</changefreq>
@@ -81,6 +89,14 @@
         <xhtml:link rel="alternate" hreflang="en" href="NonebuiltThisWeb/"/>
     </url>
     <url>
+        <loc>Nonezh/privacy/</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="Nonezh/privacy/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="Nonede/privacy/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Noneprivacy/"/>
+    </url>
+    <url>
         <loc>Nonezh/notebooks/inCommonUse/</loc>
         <lastmod>2026-12-24</lastmod>
         <changefreq>daily</changefreq>
@@ -143,6 +159,14 @@
         <xhtml:link rel="alternate" hreflang="de" href="Nonede/builtThisWeb/"/>
         <xhtml:link rel="alternate" hreflang="en" href="NonebuiltThisWeb/"/>
         <xhtml:link rel="alternate" hreflang="zh" href="Nonezh/builtThisWeb/"/>
+    </url>
+    <url>
+        <loc>Nonede/privacy/</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="de" href="Nonede/privacy/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Noneprivacy/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="Nonezh/privacy/"/>
     </url>
     <url>
         <loc>Nonede/notebooks/inCommonUse/</loc>
