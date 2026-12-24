@@ -1,5 +1,10 @@
 {% extends "base.html" %}
 
+{# Visitor statistics without cookies. Not counted: the local preview. #}
+{% block analytics %}
+<script data-goatcounter="{{ config.extra.goatcounter }}" async src="https://gc.zgo.at/count.js"></script>
+{% endblock %}
+
 {# Shown on every page whose .md file starts with "missing_images: true". #}
 {% block content %}
 {% if page.meta and page.meta.missing_images %}

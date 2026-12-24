@@ -15,9 +15,7 @@ draft_docs: |
   /notebooks/rosalind.md
 
 extra:
-  analytics:
-    provider: google
-    property: G-002R2HEMG7
+  goatcounter: https://caoyt.goatcounter.com/count  # visitor statistics, see overrides/main.html
   article_nav_bottom: true
   history_buttons: true
   social:
