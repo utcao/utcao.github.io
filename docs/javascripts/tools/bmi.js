@@ -9,22 +9,19 @@
       title: "BMI calculator", height: "Height (cm)", weight: "Weight (kg)",
       standard: "Standard", who: "WHO", china: "China",
       groups: ["Underweight", "Normal weight", "Overweight", "Obese"],
-      range: "Enter a height of 100–250 cm and a weight of 20–400 kg.",
-      note: "For adults only. BMI is a rough guide, not a diagnosis."
+      range: "Enter a height of 100–250 cm and a weight of 20–400 kg."
     },
     zh: {
       title: "BMI 计算器", height: "身高（厘米）", weight: "体重（公斤）",
       standard: "标准", who: "世界卫生组织", china: "中国",
       groups: ["体重过低", "体重正常", "超重", "肥胖"],
-      range: "请输入 100–250 厘米的身高和 20–400 公斤的体重。",
-      note: "仅适用于成年人。BMI 只是粗略参考，不能代替诊断。"
+      range: "请输入 100–250 厘米的身高和 20–400 公斤的体重。"
     },
     de: {
       title: "BMI-Rechner", height: "Größe (cm)", weight: "Gewicht (kg)",
       standard: "Standard", who: "WHO", china: "China",
       groups: ["Untergewicht", "Normalgewicht", "Übergewicht", "Adipositas"],
-      range: "Bitte eine Größe von 100–250 cm und ein Gewicht von 20–400 kg eingeben.",
-      note: "Nur für Erwachsene. Der BMI ist ein grober Richtwert, keine Diagnose."
+      range: "Bitte eine Größe von 100–250 cm und ein Gewicht von 20–400 kg eingeben."
     }
   };
 
@@ -45,8 +42,7 @@
         <option value="who">${t.who}</option>
         <option value="china">${t.china}</option>
       </select></label>
-      <p class="tool-result" aria-live="polite"></p>
-      <p class="tool-note">${t.note}</p>`;
+      <p class="tool-result" aria-live="polite"></p>`;
 
     const height = card.querySelector("[name=height]");
     const weight = card.querySelector("[name=weight]");
