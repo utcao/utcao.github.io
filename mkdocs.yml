@@ -37,9 +37,9 @@ extra:
 
 #repo_url: https://github.com/utao-cao/wiki/
 site_author: caoyt
-site_description: "Github homepage"
+site_description: "Personal homepage of Yutao Cao"
 site_dir: docs
-site_name: "Github homepage "
+site_name: "Yutao Cao"
 theme:
   name: material
   custom_dir: overrides
