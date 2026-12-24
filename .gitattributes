@@ -1,0 +1,2 @@
+# Store text with Unix line endings, so Windows edits do not show as full rewrites
+* text=auto
