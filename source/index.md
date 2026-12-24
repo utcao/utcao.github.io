@@ -1,3 +1,8 @@
+---
+hide:
+  - navigation
+---
+
 # Personal Info
 
 cao.yt@outlook.com | [LinkedIn](https://www.linkedin.com/in/caoyt) | [GitHub](https://github.com/utcao) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=yutao+cao%5Bfau%5D+china+agricultural+university%5Baffiliation%5D)
