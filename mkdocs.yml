@@ -39,11 +39,6 @@ theme:
     - search.share
     - header.autohide
 
-  # alternate:
-  #   # Switch to English
-  #   - name: Chinese
-  #     link: language/zh/
-  #     lang: zh
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/utcao
@@ -66,6 +61,40 @@ extra_javascript:
   - javascripts/config.js
   - https://polyfill.io/v3/polyfill.min.js?features=es6
   - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+# Languages: page.md = English, page.zh.md = Chinese, page.de.md = German.
+# A page without a translation shows page.md in every language.
+plugins:
+- search
+- i18n:
+    docs_structure: suffix
+    fallback_to_default: true
+    languages:
+    - locale: en
+      name: English
+      default: true
+      build: true
+    - locale: zh
+      name: 中文
+      build: true
+      nav_translations:
+        Home: 首页
+        Blogs: 博客
+        Statistics: 统计学
+        Freqentists: 频率学派
+        Bayesian: 贝叶斯
+        Languages: 编程语言
+        ThisWeb: 关于本站
+    - locale: de
+      name: Deutsch
+      build: true
+      nav_translations:
+        Home: Startseite
+        Blogs: Blog
+        Statistics: Statistik
+        Freqentists: Frequentistisch
+        Bayesian: Bayessch
+        Languages: Programmiersprachen
+        ThisWeb: Über diese Website
 #plugins:
 #  - search:
 #    separator: '[\s\-\.]+'
