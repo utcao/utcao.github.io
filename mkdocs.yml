@@ -6,6 +6,7 @@ nav:
     - Frequentists: statistics/freq.md
     - Bayesian: statistics/bayesian.md
   - ThisWeb: builtThisWeb.md
+- Tools: tools/index.md
 # Unfinished pages: visible in `mkdocs serve`, not published.
 # To publish one, remove it here and add it to nav.
 draft_docs: |
@@ -62,6 +63,8 @@ markdown_extensions:
     permalink: true
     toc_depth: 3
 extra_javascript:
+  # One file per card on the Tools page
+  - javascripts/tools/bmi.js
   - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
 extra_css:
   - stylesheets/extra.css
@@ -87,6 +90,7 @@ plugins:
         Frequentists: 频率学派
         Bayesian: 贝叶斯
         ThisWeb: 关于本站
+        Tools: 工具
     - locale: de
       name: Deutsch
       build: true
