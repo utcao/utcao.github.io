@@ -1,20 +1,23 @@
 # Über mich
 
-cao.yt@outlook.com | [github](https://github.com/utcao) | [pubmed](https://pubmed.ncbi.nlm.nih.gov/?term=yutao+cao%5Bfau%5D+china+agricultural+university%5Baffiliation%5D)
+cao.yt@outlook.com | [LinkedIn](https://www.linkedin.com/in/caoyt) | [GitHub](https://github.com/utcao) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=yutao+cao%5Bfau%5D+china+agricultural+university%5Baffiliation%5D)
 
-Ich bin wissenschaftliche Hilfskraft (Research Assistant) an der Medizinischen Fakultät der Zhejiang-Universität. Mein Schwerpunkt liegt auf der Landschaft somatischer Mutationen bei Autoimmunerkrankungen sowie auf dem Aufbau einer Datenbank zur Priorisierung regulatorischer Elemente bei Lebererkrankungen. In meinem Masterstudium habe ich mich mit Epigenomik und dem Zusammenspiel von DNA-Methylierung und Transkriptom im Muskel beschäftigt.
+Ich promoviere am Friedrich-Miescher-Laboratorium an der Schnittstelle von Evolutionsgenetik, Statistik und maschinellem Lernen. In meiner Forschung untersuche ich, wie Rauschen in der Genexpression die Anpassung an die Umwelt beeinflusst. Den Begriff „Rauschen“ verwende ich hier im weiten Sinne: als Variabilität der Expression zwischen Individuen einer Auszuchtpopulation in einer gemeinsamen Umwelt.
 
-Mein Forschungsinteresse gilt der **interdisziplinären Forschung** in Genetik und Statistik mithilfe computergestützter Methoden. Ich möchte **Genetik** mit **Statistik** und **Machine Learning/Deep Learning** in der Biologie verbinden, um die Komplexität genetischer Landschaften zu entschlüsseln, mögliche Genregulation abzuleiten und sie nach Möglichkeit zu validieren.
+## Forschung
 
-Ich lerne gern Neues, erweitere meine Fähigkeiten und wende sie in meinen Projekten an.
+Phänotypisches Rauschen, einschließlich des Rauschens in der Genexpression, geht häufig mit nachteiligen Auswirkungen auf die Fitness einher. Zahlreiche Studien haben daher die Mechanismen untersucht, die es verringern. Rauschen ist jedoch nicht immer von Nachteil: Es trägt nachweislich zur Zelldifferenzierung bei, und theoretische Modelle sagen voraus, dass es die Anpassung erleichtert. Wie Rauschen zur Anpassung beiträgt, ist dennoch kaum verstanden. Abgesehen von Hsp90, einem bekannten Puffer phänotypischer Variation, wurden bisher nur wenige Gene damit in Verbindung gebracht. Auch die Wege, auf denen sich Rauschen ausbreitet und die Fitness beeinflusst, sind noch weitgehend unklar.
+
+Mein Promotionsprojekt befasst sich mit zwei Aspekten dieser Frage: wie Expressionsrauschen Koexpressionsnetzwerke von Genen beeinflusst und was globale Veränderungen des Rauschens über viele Gene hinweg antreibt. Zusammen sollen diese Ziele dazu beitragen zu erklären, wie sich das Rauschen einzelner Gene auf ganze Netzwerke und letztlich auf die Fitness auswirken kann.
+
+Ich verfüge über sieben Jahre Ausbildung in Genetik und Bioinformatik. Neben der Evolutionsgenetik habe ich an Projekten in der funktionellen Genomik (Chromosomenorganisation) und im Hochdurchsatz-Screening (Massively Parallel Reporter Assays, MPRA) mitgewirkt. Angeregt durch diese Erfahrungen möchte ich Hochdurchsatzexperimente mit Sequenziertechnologien verbinden, um grundlegende Fragen der Evolution und der Krankheitsentstehung zu untersuchen.
 
 ## Kenntnisse
 
-1. Programmiersprachen: ![python](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=python&logoColor=white&color=2bbc8a) ![R](https://img.shields.io/badge/Code-R-informational?style=flat&logo=R&logoColor=white&color=2bbc8a) ![linux](https://img.shields.io/badge/Code-bash-informational?style=flat&logo=gnubash&logoColor=white&color=2bbc8a), Stan
+1. Programmierung: ![python](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=python&logoColor=white&color=2bbc8a) ![R](https://img.shields.io/badge/Code-R-informational?style=flat&logo=R&logoColor=white&color=2bbc8a) ![linux](https://img.shields.io/badge/Code-bash-informational?style=flat&logo=gnubash&logoColor=white&color=2bbc8a), Stan
 2. Entwicklungswerkzeuge: ![docker](https://img.shields.io/badge/Tools-Docker-informational?style=flat&logo=docker&logoColor=white&color=2bbc8a) ![snakemake](https://img.shields.io/badge/Tools-snakemake-informational?style=flat&logo=commonworkflowlanguage&logoColor=white&color=2bbc8a) ![scikit-learn](https://img.shields.io/badge/Tools-scikit_learn-informational?style=flat&logo=scikit-learn&logoColor=white&color=2bbc8a)
-3. Sprachen: Chinesisch (fließend), Englisch (gut), Französisch (Grundkenntnisse)
-4. Erfahrung mit Omics-Daten: DNA-Methylierung (WGBS), ATAC, WGS, ChIP-seq
-5. Pakete: Rstan, data.table, Pandas, scikit-learn, BeautifulSoup, RShiny [Demo](https://derekterry.shinyapps.io/dataPresentation/)
+3. Sprachen: Chinesisch (fließend), Englisch (gut), Deutsch (Grundkenntnisse)
+4. Omics-Daten: DNA-Methylierung (WGBS), ATAC-seq, WGS, ChIP-seq, RNA-seq
 
 ## Publikationen
 

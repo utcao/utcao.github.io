@@ -1,20 +1,23 @@
 # Personal Info
 
-cao.yt@outlook.com | [github](https://github.com/utcao) | [pubmed](https://pubmed.ncbi.nlm.nih.gov/?term=yutao+cao%5Bfau%5D+china+agricultural+university%5Baffiliation%5D)
+cao.yt@outlook.com | [LinkedIn](https://www.linkedin.com/in/caoyt) | [GitHub](https://github.com/utcao) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=yutao+cao%5Bfau%5D+china+agricultural+university%5Baffiliation%5D)
 
-I am a research assistant at the Zhejiang University School of Medicine. My major research work focus on landscape of somatic mutation in autoimmune disease, as well as establishing a database to further prioritize regulation elements in liver disease. My postgraduate work includes analysis of epigenomics, interplay between DNA methylation and transcriptome in muscle.
+I am a PhD student at the Friedrich Miescher Laboratory, working at the intersection of evolutionary genetics, statistics and machine learning. My research examines how gene expression noise influences environmental adaptation. Here I use "noise" in a broad sense: variability in expression among individuals of an outbred population in a shared environment.
 
-My research interest mainly focus on **interdisciplinary research** of genetics and statistics with help of computational tools. I wish to combined **Genetics** with **statistics** and **machine learning/deep learning** in the biology area to untangle complexity of genetic landscape and infer potential gene regulation and, possibly, validate it.
+## Research
+ 
+Phenotypic noise, including gene expression noise, is often associated with detrimental effects on fitness, and numerous studies have therefore investigated the mechanisms that reduce it. Yet noise is not always a cost: gene expression noise has been shown to contribute to cell differentiation, and theoretical models predict that it facilitates adaptation. Still, how noise contributes to adaptation remains poorly understood. Apart from Hsp90, a well-known buffer of phenotypic variation, few specific genes have been implicated, and the routes by which noise propagates to affect fitness remain largely unclear.
 
-I enjoy myself to gain new knowledge, expand skill set and try to exert it on my projects.
+My doctoral project addresses two aspects of this question: how expression noise affects gene co-expression networks, and what drives global shifts in noise across many genes. Together, these aims will help explain how noise in individual genes can scale up to affect whole networks and, ultimately, fitness.
+
+I have seven years of training in genetics and bioinformatics. In addition to evolutionary genetics, I have contributed to projects in functional genomics (chromosome organization) and high-throughput screening (massively parallel reporter assays, MPRA). Inspired by these experiences, I aim to integrate high-throughput experiments with sequencing technologies to address fundamental questions in both evolution and disease development.
 
 ## Skills
 
-1. Languages: ![python](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=python&logoColor=white&color=2bbc8a) ![R](https://img.shields.io/badge/Code-R-informational?style=flat&logo=R&logoColor=white&color=2bbc8a) ![linux](https://img.shields.io/badge/Code-bash-informational?style=flat&logo=gnubash&logoColor=white&color=2bbc8a), Stan
+1. Programming: ![python](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=python&logoColor=white&color=2bbc8a) ![R](https://img.shields.io/badge/Code-R-informational?style=flat&logo=R&logoColor=white&color=2bbc8a) ![linux](https://img.shields.io/badge/Code-bash-informational?style=flat&logo=gnubash&logoColor=white&color=2bbc8a), Stan
 2. Developer Tools: ![docker](https://img.shields.io/badge/Tools-Docker-informational?style=flat&logo=docker&logoColor=white&color=2bbc8a) ![snakemake](https://img.shields.io/badge/Tools-snakemake-informational?style=flat&logo=commonworkflowlanguage&logoColor=white&color=2bbc8a) ![scikit-learn](https://img.shields.io/badge/Tools-scikit_learn-informational?style=flat&logo=scikit-learn&logoColor=white&color=2bbc8a)
-3. Human Languages: fluent Chinese, good English, basic French
-4. experience of omics: DNA methylation(WGBS), ATAC, WGS, ChIP-seq
-5. packages: Rstan, data.table, Pandas, scikit-learn, BeautifulSoup, RShiny [Demo](https://derekterry.shinyapps.io/dataPresentation/)
+3. Languages: Chinese (fluent), English (good), German (basic)
+4. Omics data: DNA methylation (WGBS), ATAC-seq, WGS, ChIP-seq, RNA-seq
 
 ## List of Publications
 
