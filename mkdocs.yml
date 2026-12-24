@@ -19,6 +19,12 @@ extra:
     property: G-002R2HEMG7
   article_nav_bottom: true
   history_buttons: true
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/utcao
+      name: utao on Github
+    # - icon: fontawesome/brands/linkedin
+    #   link: https://github.com/utcao
 # - Notebooks:
 #   - PythonExercises:
 #     - DailyOperations: notebooks/inCommonUse.md
@@ -43,13 +49,6 @@ theme:
     - search.highlight
     - search.share
     - header.autohide
-
-  social:
-    - icon: fontawesome/brands/github
-      link: https://github.com/utcao
-      name: utao on Github
-    # - icon: fontawesome/brands/linkedin
-    #   link: https://github.com/utcao
 
 markdown_extensions:
 - admonition
