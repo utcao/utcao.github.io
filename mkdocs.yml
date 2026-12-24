@@ -72,6 +72,7 @@ markdown_extensions:
     permalink: true
     toc_depth: 3
 extra_javascript:
+  - javascripts/count-clicks.js  # click statistics, also used by the tools below
   # One file per card on the Tools page
   - javascripts/tools/bmi.js
   - javascripts/tools/fullscreen.js  # shared by clock and timer

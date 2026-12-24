@@ -65,6 +65,7 @@
         const r = calculate(cm, kg, standard.value);
         const number = r.bmi.toLocaleString(lang, { minimumFractionDigits: 1 });
         result.textContent = `BMI ${number} · ${t.groups[r.group]}`;
+        window.countEvent("use-bmi");  // only that it was used, never the numbers
       }
     }
     // "change" waits until a field is left, so half-typed numbers show no warning.
